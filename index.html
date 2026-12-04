@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desenvolvimento de Interface · Raphael Victor</title>
+<meta name="description" content="Atividades e laboratórios da disciplina Desenvolvimento de Interface (ADS, CEUB), organizados por aula. Cada laboratório abre funcionando no navegador.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-frame" viewBox="0 0 16 16"><path d="M5 1v14M11 1v14M1 5h14M1 11h14" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-comp" viewBox="0 0 16 16"><path d="M8 1.5 14.5 8 8 14.5 1.5 8Z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-page" viewBox="0 0 16 16"><path d="M3.5 1.5h6l3 3v10h-9z M9.5 1.5v3h3" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-time" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.5V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="file"><img class="logo" src="assets/favicon.svg" alt=""> Desenvolvimento de Interface <span>/ ADS no CEUB</span></div>
+  <nav aria-label="Links"><a href="#aulas">Aulas</a><a href="#materiais">Materiais</a><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B">Repositório no GitHub</a></nav>
+</header>
+
+<div class="layout">
+  <aside class="layers" aria-label="Sumário">
+    <h2>Camadas</h2>
+    <ol>
+      <li><a href="#inicio"><svg class="ico"><use href="#i-frame"/></svg>Início</a></li>
+      <li><a href="#linha-do-tempo"><svg class="ico"><use href="#i-time"/></svg>Linha do tempo</a></li>
+      <li class="group"><a href="#modulo-html"><svg class="ico"><use href="#i-frame"/></svg>Módulo 1: HTML</a>
+        <ol><li><a href="#pagina-tematica"><svg class="ico"><use href="#i-page"/></svg>Página temática</a></li></ol></li>
+      <li class="group"><a href="#aula-1"><svg class="ico"><use href="#i-frame"/></svg>JavaScript, aula 1</a>
+        <ol><li><a href="#lab-primeira-aplicacao"><svg class="ico"><use href="#i-comp"/></svg>Primeira aplicação</a></li>
+            <li><a href="#lab-calculadora"><svg class="ico"><use href="#i-comp"/></svg>Calculadora de operações</a></li>
+            <li><a href="#console"><svg class="ico"><use href="#i-page"/></svg>Exercícios no console</a></li></ol></li>
+      <li class="group"><a href="#aula-2"><svg class="ico"><use href="#i-frame"/></svg>JavaScript, aula 2</a>
+        <ol><li><a href="#lab-idade"><svg class="ico"><use href="#i-comp"/></svg>Verificador de idade</a></li>
+            <li><a href="#lab-media"><svg class="ico"><use href="#i-comp"/></svg>Calculadora de média</a></li></ol></li>
+      <li><a href="#materiais"><svg class="ico"><use href="#i-page"/></svg>Materiais da disciplina</a></li>
+    </ol>
+  </aside>
+
+  <main id="inicio">
+    <div class="hero">
+      <div>
+        <p class="frame-name"><b>Capa</b><span>Disciplina</span></p>
+        <div class="frame">
+          <h1>Desenvolvimento de Interface</h1>
+          <p>Atividades e laboratórios da disciplina, organizados por aula. Cada laboratório abre aqui mesmo, funcionando: experimente a calculadora ao lado.</p>
+          <p class="who">Raphael Victor, Análise e Desenvolvimento de Sistemas no CEUB. Disciplina com a Profa. Kadidja Valéria.</p>
+          <div class="actions">
+            <a class="btn primary" href="#aulas">Ver as aulas</a>
+            <a class="btn" href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B">Abrir o repositório</a>
+          </div>
+        </div>
+      </div>
+      <figure class="spec" style="margin:0">
+        <p class="frame-name"><b>Calculadora de operações</b><span>JavaScript, aula 1</span></p>
+        <div class="stage">
+          <iframe class="live" src="02-javascript/aula-01-introducao-variaveis-operadores/lab-02-calculadora-operacoes/" title="Calculadora de operações, funcionando"></iframe>
+          <div class="sel" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="redline w" aria-hidden="true"><b data-measure="w">—</b></div>
+          <div class="redline h" aria-hidden="true"><b data-measure="h">—</b></div>
+        </div>
+        <figcaption style="margin-top:44px">Medidas reais do quadro, em pixels. Digite dois números e clique em Calcular.</figcaption>
+      </figure>
+    </div>
+
+    <section id="linha-do-tempo" aria-labelledby="t-tempo">
+      <h2 id="t-tempo">Linha do tempo</h2>
+      <p class="lede">O que foi feito em cada encontro, na ordem em que aconteceu.</p>
+      <ol class="timeline frame">
+        <li><time datetime="2026-10-29">29 out 2026</time>Repositório criado para a disciplina</li>
+        <li><time datetime="2026-11-05">5 nov 2026</time>JavaScript, aula 1: variáveis e operadores, exercícios no console</li>
+        <li><time datetime="2026-11-12">12 nov 2026</time>Primeira aplicação e calculadora de operações; enunciado da página temática</li>
+        <li><time datetime="2026-11-26">26 nov 2026</time>JavaScript, aula 2: condicionais e validação de entradas</li>
+      </ol>
+    </section>
+
+    <section id="aulas" aria-labelledby="t-aulas">
+      <h2 id="t-aulas">Aulas e laboratórios</h2>
+      <p class="lede">Cada quadro mostra o laboratório funcionando. Abra para testar ou veja o código que está no repositório.</p>
+
+      <div class="lesson" id="modulo-html">
+        <div class="lesson-head"><h3>Módulo 1: HTML</h3><span class="date">Estrutura de documentos</span>
+          <p>Estrutura básica de uma página: cabeçalhos, parágrafos, listas, links, imagens e atributos.</p></div>
+        <p class="frame-name" id="pagina-tematica"><b>Página temática</b><span class="status brief">Enunciado</span></p>
+        <div class="frame doc">
+          <h4>Crie uma página HTML simples sobre um tema de sua escolha</h4>
+          <ul>
+            <li>Título da página e um título principal com tag de cabeçalho</li>
+            <li>Pelo menos dois parágrafos de texto e uma lista</li>
+            <li>Um link para outro site e uma imagem</li>
+            <li>Atributos nas tags, como <code>href</code>, <code>src</code> e <code>alt</code></li>
+            <li>Estrutura básica com <code>html</code>, <code>head</code>, <code>title</code> e <code>body</code></li>
+          </ul>
+          <a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/tree/main/01-html/atividade-pagina-tematica">Ler o enunciado completo</a>
+        </div>
+      </div>
+
+      <div class="lesson" id="aula-1">
+        <div class="lesson-head"><h3>JavaScript, aula 1: introdução, variáveis e operadores</h3><time class="date" datetime="2026-11-05">5 nov 2026</time>
+          <p>O papel do JavaScript ao lado do HTML e do CSS, variáveis com <code>let</code> e <code>const</code>, tipos de dados e operadores, e como ler valores de campos e mostrar resultados na página.</p></div>
+        <div class="labs">
+          <article class="lab" id="lab-primeira-aplicacao">
+            <p class="frame-name"><b>Lab 1: primeira aplicação</b><span class="status ok">Concluído</span></p>
+            <div class="frame">
+              <div class="thumb"><iframe src="02-javascript/aula-01-introducao-variaveis-operadores/lab-01-primeira-aplicacao/" title="Prévia: primeira aplicação" loading="lazy" tabindex="-1"></iframe></div>
+              <div class="body">
+                <h4>Primeira aplicação JavaScript</h4>
+                <p>Uma página HTML ligada a um arquivo de script, que escreve mensagens no console do navegador.</p>
+                <ul class="tags"><li>&lt;script src&gt;</li><li>console.log</li></ul>
+                <div class="links"><a href="02-javascript/aula-01-introducao-variaveis-operadores/lab-01-primeira-aplicacao/">Abrir o lab</a><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/tree/main/02-javascript/aula-01-introducao-variaveis-operadores/lab-01-primeira-aplicacao">Ver o código</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="lab" id="lab-calculadora">
+            <p class="frame-name"><b>Lab 2: calculadora de operações</b><span class="status ok">Concluído</span></p>
+            <div class="frame">
+              <div class="thumb"><iframe src="02-javascript/aula-01-introducao-variaveis-operadores/lab-02-calculadora-operacoes/" title="Prévia: calculadora de operações" loading="lazy" tabindex="-1"></iframe></div>
+              <div class="body">
+                <h4>Calculadora de operações</h4>
+                <p>Lê dois números, calcula soma, subtração, multiplicação e divisão e trata campos vazios e divisão por zero.</p>
+                <ul class="tags"><li>addEventListener</li><li>Number()</li><li>template string</li><li>aria-live</li></ul>
+                <div class="links"><a href="02-javascript/aula-01-introducao-variaveis-operadores/lab-02-calculadora-operacoes/">Abrir o lab</a><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/tree/main/02-javascript/aula-01-introducao-variaveis-operadores/lab-02-calculadora-operacoes">Ver o código</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="lab" id="console">
+            <p class="frame-name"><b>Exercícios no console</b><span class="status ok">Concluído</span></p>
+            <div class="frame doc" style="padding:20px">
+              <h4>Prática no DevTools</h4>
+              <p>Histórico da sessão no console: <code>console.log</code>, <code>typeof</code>, variáveis e operadores. No fim, a média de três notas mostra na prática a precedência de operadores: <code>7 + 8 + 9 / 3</code> dá 18, e <code>(7 + 8 + 9) / 3</code> dá 8.</p>
+              <div class="links"><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/blob/main/02-javascript/aula-01-introducao-variaveis-operadores/exercicios-console/console-05-11-2026.md">Ler o registro</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="lesson" id="aula-2">
+        <div class="lesson-head"><h3>JavaScript, aula 2: condicionais e validação de entradas</h3><time class="date" datetime="2026-11-26">26 nov 2026</time>
+          <p>Decisões com <code>if</code> e <code>else</code>, conversão e limpeza de valores digitados e validação de faixas antes de mostrar o resultado.</p></div>
+        <div class="labs">
+          <article class="lab" id="lab-idade">
+            <p class="frame-name"><b>Lab 1: verificador de idade</b><span class="status ok">Concluído</span></p>
+            <div class="frame">
+              <div class="thumb"><iframe src="02-javascript/aula-02-condicionais-validacao/lab-01-verificador-de-idade/" title="Prévia: verificador de idade" loading="lazy" tabindex="-1"></iframe></div>
+              <div class="body">
+                <h4>Verificador de idade</h4>
+                <p>Recusa campo vazio e idades fora de 0 a 120 e informa se a pessoa é maior ou menor de idade.</p>
+                <ul class="tags"><li>trim()</li><li>Number.isInteger</li><li>if / else</li><li>role="status"</li></ul>
+                <div class="links"><a href="02-javascript/aula-02-condicionais-validacao/lab-01-verificador-de-idade/">Abrir o lab</a><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/tree/main/02-javascript/aula-02-condicionais-validacao/lab-01-verificador-de-idade">Ver o código</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="lab" id="lab-media">
+            <p class="frame-name"><b>Lab 2: calculadora de média</b><span class="status wip">Em andamento</span></p>
+            <div class="frame">
+              <div class="thumb"><iframe src="02-javascript/aula-02-condicionais-validacao/lab-02-calculadora-de-media/" title="Prévia: calculadora de média" loading="lazy" tabindex="-1"></iframe></div>
+              <div class="body">
+                <h4>Calculadora de média</h4>
+                <p>Estrutura pronta com três notas. Faltam as etapas marcadas no código: validar, calcular a média e mostrar a situação.</p>
+                <ul class="tags"><li>validação 0 a 10</li><li>média</li><li>if / else</li></ul>
+                <div class="links"><a href="02-javascript/aula-02-condicionais-validacao/lab-02-calculadora-de-media/">Abrir o lab</a><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/tree/main/02-javascript/aula-02-condicionais-validacao/lab-02-calculadora-de-media">Ver o código</a></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="materiais" aria-labelledby="t-mat">
+      <h2 id="t-mat">Materiais da disciplina</h2>
+      <p class="lede">Material de apoio da aula 1 de JavaScript, entregue pela professora.</p>
+      <ul class="files">
+        <li><a href="02-javascript/aula-01-introducao-variaveis-operadores/material/material-do-estudante-aula-01.pdf"><span class="kind">PDF</span><span>Material do estudante, aula 1<br><small>Introdução, variáveis e operadores: o guia prático</small></span><small>114 KB</small></a></li>
+        <li><a href="https://github.com/RaphaLima38/Desenvolvimento_Interface_ADS_B/blob/main/02-javascript/aula-01-introducao-variaveis-operadores/material/material-do-estudante-aula-01.md"><span class="kind md">MD</span><span>Material do estudante, aula 1, em texto<br><small>A mesma apostila, para ler direto no GitHub</small></span><small>14 KB</small></a></li>
+        <li><a href="02-javascript/aula-01-introducao-variaveis-operadores/material/lista-exercicios-console-aula-01.pdf"><span class="kind">PDF</span><span>Lista de exercícios no console, aula 1<br><small>Exercícios para praticar no DevTools</small></span><small>80 KB</small></a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Feito por Raphael Victor para a disciplina Desenvolvimento de Interface, no curso de Análise e Desenvolvimento de Sistemas do CEUB.
+      O código dos laboratórios está em domínio público (CC0). <a href="https://github.com/RaphaLima38">Perfil no GitHub</a>
+    </footer>
+  </main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
